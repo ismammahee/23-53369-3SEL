@@ -1,0 +1,1 @@
+- T-02: Added member registration feature

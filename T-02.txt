@@ -1,0 +1,1 @@
+Card: T-02. As a member, I want to register with email, So that I can create an account. Acceptance Criteria: Registration works with a valid email
